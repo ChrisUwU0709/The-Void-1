@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Void | Coverage</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #0b0b0b; color: #ffffff; }
+        header { position: fixed; top: 0; width: 100%; background-color: rgba(11, 11, 11, 0.95); padding: 20px; display: flex; justify-content: space-between; align-items: center; z-index: 1000; border-bottom: 1px solid #222; }
+        header .logo { font-size: 24px; font-weight: bold; letter-spacing: 2px; color: #ff3e3e; text-decoration: none; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        nav a:hover, nav a.activo { color: #ff3e3e; }
+        .lang-switch { border: 1px solid #ff3e3e; padding: 5px 10px; border-radius: 4px; font-size: 0.85rem; color: #ff3e3e !important; }
+        section { padding: 120px 20px 80px 20px; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; max-width: 800px; margin: 0 auto; }
+        h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        .info-contacto { font-size: 1.1rem; line-height: 2; color: #ccc; margin-bottom: 40px; }
+        .info-contacto strong { color: #ff3e3e; }
+        .delivery-container { display: flex; flex-direction: column; gap: 15px; width: 100%; max-width: 400px; margin-bottom: 40px; }
+        .btn-delivery { display: flex; align-items: center; justify-content: center; gap: 15px; padding: 15px; font-weight: bold; text-decoration: none; border-radius: 8px; font-size: 1.1rem; transition: transform 0.3s, box-shadow 0.3s; }
+        .btn-delivery:hover { transform: translateY(-3px); }
+        .doordash { background-color: #FF3008; color: white; box-shadow: 0 0 15px rgba(255, 48, 8, 0.3); }
+        .ubereats { background-color: #06C167; color: white; box-shadow: 0 0 15px rgba(6, 193, 103, 0.3); }
+        .redes-sociales { display: flex; gap: 25px; }
+        .btn-social { display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; border-radius: 50%; background-color: #1a1a1a; color: #fff; font-size: 1.8rem; text-decoration: none; border: 1px solid #222; transition: all 0.3s; }
+        .btn-social.whatsapp:hover { color: #25D366; border-color: #25D366; transform: translateY(-5px); box-shadow: 0 0 15px rgba(37, 211, 102, 0.4); }
+        .btn-social.instagram:hover { color: #E1306C; border-color: #E1306C; transform: translateY(-5px); box-shadow: 0 0 15px rgba(225, 48, 108, 0.4); }
+        @media (max-width: 768px) { header { flex-direction: column; gap: 15px; } nav a { margin: 0 10px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">THE VOID</a>
+        <nav>
+            <a href="en-inicio.html">Home</a>
+            <a href="en-menu.html">Menu</a>
+            <a href="en-cobertura.html" class="activo">Coverage</a>
+            <a href="es-cobertura.html" class="lang-switch">ES</a>
+        </nav>
+    </header>
+    <section>
+        <h2>DELIVERY AREA</h2>
+        <p style="color: #888; margin-bottom: 30px;">Operating 100% digitally from our central kitchen</p>
+        <div class="info-contacto">
+            <p>📍 <strong>Base Location:</strong> San Luis, AZ</p>
+            <p>🚗 <strong>Coverage:</strong> 10-mile radius</p>
+            <p>⏰ <strong>Hours:</strong> Thursday to Sunday — 6:00 PM to 12:00 AM</p>
+        </div>
+        <div class="delivery-container">
+            <a href="#" target="_blank" class="btn-delivery doordash"><i class="fa-solid fa-bicycle"></i> Order through DoorDash</a>
+            <a href="#" target="_blank" class="btn-delivery ubereats"><i class="fa-solid fa-motorcycle"></i> Order through Uber Eats</a>
+        </div>
+        <div class="redes-sociales">
+            <a href="#" class="btn-social whatsapp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" class="btn-social instagram" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+    </section>
+</body>
+</html>

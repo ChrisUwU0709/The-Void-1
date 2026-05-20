@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Void | Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; -webkit-tap-highlight-color: transparent; }
+        body { background-color: #121212; color: #ffffff; }
+        header { position: fixed; top: 0; width: 100%; background-color: rgba(11, 11, 11, 0.95); padding: 20px; display: flex; justify-content: space-between; align-items: center; z-index: 1000; border-bottom: 1px solid #222; }
+        header .logo { font-size: 24px; font-weight: bold; letter-spacing: 2px; color: #ff3e3e; text-decoration: none; }
+        nav a { color: #fff; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        nav a:hover, nav a.activo { color: #ff3e3e; }
+        .lang-switch { border: 1px solid #ff3e3e; padding: 5px 10px; border-radius: 4px; font-size: 0.85rem; color: #ff3e3e !important; }
+        section { padding: 120px 20px 80px 20px; min-height: 100vh; display: flex; flex-direction: column; align-items: center; text-align: center; }
+        h2 { font-size: 2.5rem; margin-bottom: 10px; }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; width: 100%; max-width: 1200px; margin-top: 40px; }
+        .menu-item { background-color: #1a1a1a; border-radius: 8px; overflow: hidden; border: 1px solid #222; text-align: left; transition: transform 0.3s; cursor: pointer; }
+        .menu-item:hover { border-color: #ff3e3e; }
+        .menu-info { padding: 20px; }
+        .menu-info h3 { margin-bottom: 10px; font-size: 1.4rem; display: flex; justify-content: space-between; align-items: center; }
+        .menu-info h3::after { content: '\f107'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 1rem; color: #555; transition: transform 0.3s; }
+        .menu-item.activo h3::after { transform: rotate(180deg); color: #ff3e3e; }
+        .menu-info p { color: #999; font-size: 0.95rem; margin-bottom: 15px; }
+        .precio { color: #ff3e3e; font-weight: bold; font-size: 1.2rem; }
+        .detalles-extra { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out, padding 0.4s ease; background-color: #151515; color: #bbb; font-size: 0.9rem; }
+        .menu-item.activo .detalles-extra { max-height: 200px; padding: 15px 20px; border-top: 1px solid #222; }
+        .detalles-extra ul { list-style: none; }
+        .detalles-extra li { margin-bottom: 5px; }
+        .detalles-extra li i { color: #ff3e3e; margin-right: 8px; font-size: 0.8rem; }
+        @media (max-width: 768px) { header { flex-direction: column; gap: 15px; } nav a { margin: 0 10px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">THE VOID</a>
+        <nav>
+            <a href="en-inicio.html">Home</a>
+            <a href="en-menu.html" class="activo">Menu</a>
+            <a href="en-cobertura.html">Coverage</a>
+            <a href="es-menu.html" class="lang-switch">ES</a>
+        </nav>
+    </header>
+    <section>
+        <h2>Our Specialties</h2>
+        <p style="color: #ff3e3e; font-size: 0.9rem; font-style: italic;">👉 Tap an item to see details and sides</p>
+        <div class="menu-grid">
+            <div class="menu-item" onclick="toggleItem(this)">
+                <div class="menu-info">
+                    <h3>Burger Void</h3>
+                    <p>Brioche bun, double premium beef patty, melted cheddar cheese, crispy bacon, and house secret sauce.</p>
+                    <span class="precio">$12.50</span>
+                </div>
+                <div class="detalles-extra">
+                    <ul>
+                        <li><i class="fa-solid fa-circle"></i> 100% Premium beef patty.</li>
+                        <li><i class="fa-solid fa-circle"></i> Includes a small side of seasoned fries.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="menu-item" onclick="toggleItem(this)">
+                <div class="menu-info">
+                    <h3>Eclipse Wings</h3>
+                    <p>10 pieces of crispy wings tossed in our handcrafted spicy BBQ-Chipotle sauce.</p>
+                    <span class="precio">$10.00</span>
+                </div>
+                <div class="detalles-extra">
+                    <ul>
+                        <li><i class="fa-solid fa-circle"></i> Served with celery, carrots, and homemade Ranch.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="menu-item" onclick="toggleItem(this)">
+                <div class="menu-info">
+                    <h3>Glitch Fries</h3>
+                    <p>Rustic-cut seasoned fries topped with garlic aioli, parmesan cheese, and fresh parsley.</p>
+                    <span class="precio">$6.50</span>
+                </div>
+                <div class="detalles-extra">
+                    <ul>
+                        <li><i class="fa-solid fa-circle"></i> Thick-cut natural potatoes with skin.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="menu-item" onclick="toggleItem(this)">
+                <div class="menu-info">
+                    <h3>Mystery Box</h3>
+                    <p>Dare to enter the void? A chef-selected surprise combination including an entree, a side, and an exclusive extra.</p>
+                    <span class="precio">$18.00</span>
+                </div>
+                <div class="detalles-extra">
+                    <ul>
+                        <li><i class="fa-solid fa-circle"></i> Surprise contents change every single weekend.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="menu-item" onclick="toggleItem(this)">
+                <div class="menu-info">
+                    <h3>Cosmic Lemonade</h3>
+                    <p>Refreshing natural lemonade infused with wild black berries and a glowing secret touch.</p>
+                    <span class="precio">$4.50</span>
+                </div>
+                <div class="detalles-extra">
+                    <ul>
+                        <li><i class="fa-solid fa-circle"></i> 16 oz freshly squeezed daily.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        function toggleItem(elemento) {
+            const estaActivo = elemento.classList.contains('activo');
+            document.querySelectorAll('.menu-item').forEach(item => item.classList.remove('activo'));
+            if (!estaActivo) elemento.classList.add('activo');
+        }
+    </script>
+</body>
+</html>
